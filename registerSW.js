@@ -1,0 +1,1 @@
+if('serviceWorker' in navigator) {window.addEventListener('load', () => {navigator.serviceWorker.register('/Machli-Mitr/sw.js', { scope: '/Machli-Mitr/' })})}
