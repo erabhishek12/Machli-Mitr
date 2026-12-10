@@ -1,0 +1,1 @@
+{"compilerOptions":{"composite":true,"outDir":".tsconfig-build","tsBuildInfoFile":".tsconfig-build/node.tsbuildinfo","skipLibCheck":true,"module":"ESNext","moduleResolution":"Bundler"},"include":["vite.config.ts"]}
